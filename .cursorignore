@@ -1,0 +1,8 @@
+# 依赖和 VitePress 构建缓存。content/assets、content/library、import 仍可搜索。
+**/node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/.vitepress/data/
+docs/.vitepress/sidebar.generated.json
+docs/articles/
+.wrangler/
