@@ -154,7 +154,7 @@ coverTone: light
 | --- | --- |
 | 只要流程手册 | 本 Skill（专项申报流程指南） |
 | 写申报书正文、按模板填报 | `gov-tech-shenbaoshu-docx`，或湖北先补后股等专用 Skill |
-| 区域客户摸底 | 区域市场调研表 |
+| 区域客户摸底 | [省域客户作战地图](/articles/workflows/provincial-customer-battle-map)（曾用名：区域市场调研表） |
 | 政策长文呈报 | `policy-document-writing` |
 
 文中湖北、长春、重庆高新区等例子，只说明手册应抽取哪些字段。具体条件、额度与截止时间，以用户提供的当次申报通知为准。
