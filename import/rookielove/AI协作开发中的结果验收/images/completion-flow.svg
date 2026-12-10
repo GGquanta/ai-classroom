@@ -3,8 +3,8 @@
   <desc id="desc">准备输入、执行任务、核验产物、目标环境验收、确认交付，五步分别保存检查依据。</desc>
   <rect width="1200" height="390" fill="#f7f9fc" rx="24"/>
   <g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
-    <text x="48" y="61" fill="#172b4d" font-size="30" font-weight="600">“完成”到了哪一步？</text>
-    <text x="48" y="100" fill="#526179" font-size="21">前一步的成功，只能确认前一步。</text>
+    <text x="48" y="61" fill="#172b4d" font-size="30" font-weight="600">任务完成阶段与核验依据</text>
+    <text x="48" y="100" fill="#526179" font-size="21">分别记录任务执行、产物检查与环境验收。</text>
     <g fill="#fff" stroke="#cbd6e5" stroke-width="2">
       <rect x="40" y="142" width="200" height="158" rx="14"/>
       <rect x="270" y="142" width="200" height="158" rx="14"/>
@@ -25,6 +25,6 @@
       <text x="1060" y="236">接收位置</text><text x="1060" y="268">待办事项</text>
     </g>
     <g fill="#7c91ac"><path d="M246 213h14v-7l10 13-10 13v-7h-14z"/><path d="M476 213h14v-7l10 13-10 13v-7h-14z"/><path d="M706 213h14v-7l10 13-10 13v-7h-14z"/><path d="M936 213h14v-7l10 13-10 13v-7h-14z"/></g>
-    <text x="48" y="350" fill="#526179" font-size="21">每次交接写清：做了什么 · 证据在哪里 · 还有什么没完成</text>
+    <text x="48" y="350" fill="#526179" font-size="21">交接记录：已完成工作 · 验收依据 · 未完成事项</text>
   </g>
 </svg>
