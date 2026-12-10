@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">从执行到交付，每一步保留自己的证据</title>
+  <desc id="desc">准备输入、执行任务、核验产物、目标环境验收、确认交付，五步分别保存检查依据。</desc>
+  <rect width="1200" height="390" fill="#f7f9fc" rx="24"/>
+  <g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="48" y="61" fill="#172b4d" font-size="30" font-weight="600">“完成”到了哪一步？</text>
+    <text x="48" y="100" fill="#526179" font-size="21">前一步的成功，只能确认前一步。</text>
+    <g fill="#fff" stroke="#cbd6e5" stroke-width="2">
+      <rect x="40" y="142" width="200" height="158" rx="14"/>
+      <rect x="270" y="142" width="200" height="158" rx="14"/>
+      <rect x="500" y="142" width="200" height="158" rx="14"/>
+      <rect x="730" y="142" width="200" height="158" rx="14"/>
+      <rect x="960" y="142" width="200" height="158" rx="14"/>
+    </g>
+    <g font-size="25" font-weight="600" fill="#234d78" text-anchor="middle">
+      <text x="140" y="189">准备输入</text><text x="370" y="189">执行任务</text>
+      <text x="600" y="189">核验产物</text><text x="830" y="189">环境验收</text>
+      <text x="1060" y="189">确认交付</text>
+    </g>
+    <g font-size="20" fill="#526179" text-anchor="middle">
+      <text x="140" y="236">材料、版本</text><text x="140" y="268">处理范围</text>
+      <text x="370" y="236">运行记录</text><text x="370" y="268">实际退出状态</text>
+      <text x="600" y="236">文件、格式</text><text x="600" y="268">原始计数</text>
+      <text x="830" y="236">目标环境</text><text x="830" y="268">真实运行记录</text>
+      <text x="1060" y="236">接收位置</text><text x="1060" y="268">待办事项</text>
+    </g>
+    <g fill="#7c91ac"><path d="M246 213h14v-7l10 13-10 13v-7h-14z"/><path d="M476 213h14v-7l10 13-10 13v-7h-14z"/><path d="M706 213h14v-7l10 13-10 13v-7h-14z"/><path d="M936 213h14v-7l10 13-10 13v-7h-14z"/></g>
+    <text x="48" y="350" fill="#526179" font-size="21">每次交接写清：做了什么 · 证据在哪里 · 还有什么没完成</text>
+  </g>
+</svg>
