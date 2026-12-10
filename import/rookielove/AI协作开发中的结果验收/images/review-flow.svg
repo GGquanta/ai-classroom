@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">执行与复核的交接关系</title>
+  <desc id="desc">执行AI生成产物与原始记录，复核AI直接查看材料，人根据证据及边界决定是否采用结论。</desc>
+  <rect width="1200" height="480" fill="#f7f9fc" rx="24"/>
+  <g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="48" y="63" fill="#172b4d" font-size="30" font-weight="600">执行与复核的交接关系</text>
+    <g fill="#fff" stroke="#cbd6e5" stroke-width="2">
+      <rect x="50" y="140" width="225" height="164" rx="14"/>
+      <rect x="340" y="140" width="225" height="164" rx="14"/>
+      <rect x="630" y="140" width="225" height="164" rx="14"/>
+      <rect x="920" y="140" width="230" height="164" rx="14"/>
+    </g>
+    <g font-size="26" font-weight="600" fill="#234d78" text-anchor="middle">
+      <text x="162" y="187">执行 AI</text><text x="452" y="187">文件与记录</text>
+      <text x="742" y="187">复核 AI</text><text x="1035" y="187">交付确认</text>
+    </g>
+    <g font-size="21" fill="#526179" text-anchor="middle">
+      <text x="162" y="236">完成指定任务</text><text x="162" y="272">说明实际状态</text>
+      <text x="452" y="236">产物、日志、差异</text><text x="452" y="272">保留输入范围</text>
+      <text x="742" y="236">直接检查材料</text><text x="742" y="272">写明未确认事项</text>
+      <text x="1035" y="236">核对依据与适用范围</text><text x="1035" y="272">决定是否采用</text>
+    </g>
+    <g fill="#7c91ac"><path d="M288 215h27v-8l13 14-13 14v-8h-27z"/><path d="M578 215h27v-8l13 14-13 14v-8h-27z"/><path d="M868 215h27v-8l13 14-13 14v-8h-27z"/></g>
+    <rect x="50" y="348" width="1100" height="80" rx="12" fill="#e9eff7"/>
+    <text x="78" y="380" fill="#234d78" font-size="22">复核者需说明：本次重新执行 / 本次核对历史记录 / 当前无法确认</text>
+    <text x="78" y="412" fill="#526179" font-size="20">分别说明实际检查内容、执行范围及当前无法确认的事项。</text>
+  </g>
+</svg>
