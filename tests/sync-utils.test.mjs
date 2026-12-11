@@ -7,6 +7,7 @@ import {
   parseFrontmatter,
   serializeFrontmatter,
   rewriteImagePaths,
+  sanitizeArticleSource,
   extractTitleFromBody,
   extractDescription,
 } from '../scripts/lib/sync-utils.mjs'
@@ -143,6 +144,23 @@ protected: true
         rewriteImagePaths(body, 'grok-bot-wechat'),
         '![封面](/assets/grok-bot-wechat/cover.jpg)',
       )
+    })
+  })
+
+  describe('sanitizeArticleSource', () => {
+    it('移除导出 Markdown 中无法独立使用的 Vue 脚本和组件', () => {
+      const body = `<script setup>
+import DemoBoard from '../../.vitepress/theme/components/DemoBoard.vue'
+</script>
+
+开场内容。
+
+<DemoBoard />
+
+结尾内容。
+`
+
+      assert.equal(sanitizeArticleSource(body), '开场内容。\n\n结尾内容。\n')
     })
   })
 
