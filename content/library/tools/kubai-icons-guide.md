@@ -33,6 +33,10 @@ import KubaiIconBoard from '../../.vitepress/theme/components/KubaiIconBoard.vue
 | 双色 | 导航、列表、标签，想要比线性更醒目时 | `kubai-icons-react/duotone` |
 | 线性 | 按钮、菜单、表单，和文字并排时 | `kubai-icons-react/line` |
 
+以「文件夹」为例，三种风格大致是这样：
+
+![同一种图标的三种风格：分层、双色、线性](images/style-compare.png)
+
 线性图标的默认线宽是 `2`：细字可用 `1.5`，粗字可用 `2.5`。不传颜色时，图标会跟随文字颜色；分层风格觉得太跳时，可设为 `soft`。
 
 需要「新建、完成、关闭」时，优先搜索组合名称，例如 `folder-plus`、`user-check`、`bell-off`，不用重新画一个图标。
