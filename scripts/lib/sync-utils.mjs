@@ -130,6 +130,17 @@ export function rewriteImagePaths(body, slug) {
 }
 
 /**
+ * 移除文章导出 Markdown 中依赖 VitePress 运行时的 Vue 代码，
+ * 使其可作为静态文件被下载、复制或输入给 AI。
+ * @param {string} body
+ */
+export function sanitizeArticleSource(body) {
+  return body
+    .replace(/<script\s+setup>[\s\S]*?<\/script>\s*/g, '')
+    .replace(/<[A-Z][A-Za-z0-9]*(?:\s+[^>]*)?\s*\/>\s*/g, '')
+}
+
+/**
  * @param {string} body
  */
 export function extractTitleFromBody(body) {
