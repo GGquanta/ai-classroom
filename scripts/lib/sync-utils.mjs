@@ -135,9 +135,16 @@ export function rewriteImagePaths(body, slug) {
  * @param {string} body
  */
 export function sanitizeArticleSource(body) {
-  return body
-    .replace(/<script\s+setup>[\s\S]*?<\/script>\s*/g, '')
+  const fences = []
+  const masked = body.replace(/```[\s\S]*?```/g, (block) => {
+    const token = `\u0000FENCE${fences.length}\u0000`
+    fences.push(block)
+    return token
+  })
+  const cleaned = masked
+    .replace(/<script\s+setup\b[^>]*>[\s\S]*?<\/script>\s*/g, '')
     .replace(/<[A-Z][A-Za-z0-9]*(?:\s+[^>]*)?\s*\/>\s*/g, '')
+  return cleaned.replace(/\u0000FENCE(\d+)\u0000/g, (_, index) => fences[Number(index)])
 }
 
 /**

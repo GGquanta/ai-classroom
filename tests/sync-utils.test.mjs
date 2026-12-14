@@ -162,6 +162,11 @@ import DemoBoard from '../../.vitepress/theme/components/DemoBoard.vue'
 
       assert.equal(sanitizeArticleSource(body), '开场内容。\n\n结尾内容。\n')
     })
+
+    it('保留代码块中的组件标签', () => {
+      const body = '说明。\n\n```tsx\n<Search size={16} />\n```\n'
+      assert.equal(sanitizeArticleSource(body), body)
+    })
   })
 
   describe('extractTitleFromBody', () => {

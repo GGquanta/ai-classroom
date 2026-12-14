@@ -1,14 +1,15 @@
 ---
 title: Kubai Icons：一套会动的开源图标
-description: 认识三种图标风格，学会在官网挑选、下载或接入页面；也附上交给 AI 批量使用和补画图标的提示词。
+description: 认识 Kubai Icons 的分层、双色和线性三种风格，学会在官网挑选、下载或接入页面，并附上交给 AI 批量使用和补画图标的提示词。
 author: niuqq
-date: 2026-12-07
+date: 2026-12-14
 tags:
   - kubai-icons
   - icons
   - agent-skills
 category: tools
 cover: /assets/kubai-icons-guide/cover.png
+coverTone: light
 ---
 
 <script setup>
