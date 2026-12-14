@@ -19,6 +19,7 @@ import {
   parseFrontmatter,
   serializeFrontmatter,
   rewriteImagePaths,
+  sanitizeArticleSource,
   extractTitleFromBody,
   extractDescription,
 } from './lib/sync-utils.mjs'
@@ -224,7 +225,7 @@ async function main() {
 
         const sourceDir = join(ARTICLE_SOURCES, category.id)
         await mkdir(sourceDir, { recursive: true })
-        await writeFile(join(sourceDir, `${slug}.md`), rewrittenBody, 'utf-8')
+        await writeFile(join(sourceDir, `${slug}.md`), sanitizeArticleSource(rewrittenBody), 'utf-8')
       }
 
       const link = `/articles/${category.id}/${slug}`
